@@ -7,7 +7,7 @@ I build across the full stack — from low-level embedded systems and ARM assemb
 ## What I'm working on
 - Andrew Ng ML Specialization
 - NumPy / Pandas / Matplotlib foundations
-- Building toward a deployed LLM/RAG project by end of 2025
+- Building toward a deployed LLM/RAG project by end of 2026
 
 ## Tech I use
 **Languages:** C++, Python, Java, Dart, C, JavaScript, ARM Assembly, Bash  
